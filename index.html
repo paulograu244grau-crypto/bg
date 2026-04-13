@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BG Bagual Barbearia</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="h-full font-body bg-[#0a0a0a] text-[#e8e0d0] overflow-auto">
+  <div class="grain-overlay"></div>
+
+  <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500" style="background: transparent;">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full border-2 border-[#c8a44e] flex items-center justify-center">
+          <span class="font-display text-[#c8a44e] text-lg tracking-wider">BG</span>
+        </div>
+        <span class="font-display text-xl tracking-[0.2em] text-[#e8e0d0] hidden sm:block">BAGUAL</span>
+      </div>
+
+      <div class="hidden md:flex items-center gap-8 text-sm tracking-wider uppercase">
+        <a href="#inicio" class="nav-link text-[#c8a44e]">Início</a>
+        <a href="#servicos" class="nav-link text-[#e8e0d0] hover:text-[#c8a44e] transition-colors">Serviços</a>
+        <a href="#sobre" class="nav-link text-[#e8e0d0] hover:text-[#c8a44e] transition-colors">Sobre</a>
+        <a href="#contato" class="nav-link text-[#e8e0d0] hover:text-[#c8a44e] transition-colors">Contato</a>
+      </div>
+
+      <button id="mobile-menu-btn" class="md:hidden text-[#c8a44e]" aria-label="Abrir menu mobile">
+        <i data-lucide="menu" style="width:24px;height:24px;"></i>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+      <div class="flex flex-col gap-3 text-sm tracking-wider uppercase">
+        <a href="#inicio" class="text-[#c8a44e] py-2">Início</a>
+        <a href="#servicos" class="text-[#e8e0d0] py-2">Serviços</a>
+        <a href="#sobre" class="text-[#e8e0d0] py-2">Sobre</a>
+        <a href="#contato" class="text-[#e8e0d0] py-2">Contato</a>
+      </div>
+    </div>
+  </nav>
+
+  <section id="inicio" class="hero-bg relative min-h-[600px] flex items-center justify-center text-center px-6" style="height: 100%;">
+    <div class="relative z-10 max-w-3xl">
+      <div class="animate-in delay-1 mb-4"><span class="scissor-icon text-4xl">✂️</span></div>
+      <div class="gold-line w-24 mx-auto mb-6 animate-in delay-1"></div>
+
+      <h1 id="el-hero-title" class="font-display text-6xl sm:text-8xl tracking-[0.15em] text-[#e8e0d0] animate-in delay-2 leading-tight">
+        BG BAGUAL<br />BARBEARIA
+      </h1>
+      <p id="el-hero-subtitle" class="text-[#c8a44e] tracking-[0.3em] uppercase text-sm sm:text-base mt-4 animate-in delay-3">
+        Tradição e estilo gaúcho no corte
+      </p>
+
+      <div class="gold-line w-24 mx-auto mt-6 mb-8 animate-in delay-3"></div>
+      <a href="#servicos" id="el-cta-btn" class="cta-btn inline-block bg-[#c8a44e] text-[#0a0a0a] font-display text-xl tracking-[0.15em] px-10 py-4 animate-in delay-4">
+        AGENDE AGORA
+      </a>
+
+      <div class="animate-in delay-5 mt-10 flex justify-center gap-6">
+        <a href="https://www.instagram.com/bgbagual.barbearia/" target="_blank" rel="noopener noreferrer" class="text-[#e8e0d0] hover:text-[#c8a44e] transition-colors">
+          <i data-lucide="instagram" style="width:22px;height:22px;"></i>
+        </a>
+        <a href="https://api.whatsapp.com/send?text=Ola%2C%20quero%20agendar%20na%20BG%20Bagual%20Barbearia" target="_blank" rel="noopener noreferrer" class="text-[#e8e0d0] hover:text-[#c8a44e] transition-colors" data-whatsapp-link>
+          <i data-lucide="phone" style="width:22px;height:22px;"></i>
+        </a>
+        <a href="#contato" class="text-[#e8e0d0] hover:text-[#c8a44e] transition-colors">
+          <i data-lucide="map-pin" style="width:22px;height:22px;"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce text-[#c8a44e] opacity-60">
+      <i data-lucide="chevron-down" style="width:28px;height:28px;"></i>
+    </div>
+  </section>
+
+  <section id="servicos" class="scroll-section relative z-10 py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-14">
+        <p class="text-[#c8a44e] tracking-[0.3em] uppercase text-xs mb-2">O que oferecemos</p>
+        <h2 class="font-display text-4xl sm:text-5xl tracking-[0.1em] text-[#e8e0d0]">SERVIÇOS</h2>
+        <div class="gold-line w-16 mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="service-card bg-[#111108] rounded-sm p-8 text-center">
+          <div class="text-3xl mb-4">💈</div>
+          <h3 class="font-display text-2xl tracking-wider text-[#c8a44e] mb-2">CORTE</h3>
+          <p class="text-[#e8e0d0] opacity-60 text-sm leading-relaxed">Corte masculino clássico ou moderno, com acabamento impecável.</p>
+          <p class="font-display text-xl text-[#c8a44e] mt-4">R$ 45</p>
+        </div>
+        <div class="service-card bg-[#111108] rounded-sm p-8 text-center">
+          <div class="text-3xl mb-4">🪒</div>
+          <h3 class="font-display text-2xl tracking-wider text-[#c8a44e] mb-2">BARBA</h3>
+          <p class="text-[#e8e0d0] opacity-60 text-sm leading-relaxed">Aparação e modelagem de barba com navalha e toalha quente.</p>
+          <p class="font-display text-xl text-[#c8a44e] mt-4">R$ 35</p>
+        </div>
+        <div class="service-card bg-[#111108] rounded-sm p-8 text-center">
+          <div class="text-3xl mb-4">✂️</div>
+          <h3 class="font-display text-2xl tracking-wider text-[#c8a44e] mb-2">COMBO</h3>
+          <p class="text-[#e8e0d0] opacity-60 text-sm leading-relaxed">Corte + barba completo. O pacote perfeito pro bagual.</p>
+          <p class="font-display text-xl text-[#c8a44e] mt-4">R$ 70</p>
+        </div>
+        <div class="service-card bg-[#111108] rounded-sm p-8 text-center">
+          <div class="text-3xl mb-4">🧴</div>
+          <h3 class="font-display text-2xl tracking-wider text-[#c8a44e] mb-2">HIDRATAÇÃO</h3>
+          <p class="text-[#e8e0d0] opacity-60 text-sm leading-relaxed">Tratamento capilar para cabelos saudáveis e com brilho.</p>
+          <p class="font-display text-xl text-[#c8a44e] mt-4">R$ 30</p>
+        </div>
+        <div class="service-card bg-[#111108] rounded-sm p-8 text-center">
+          <div class="text-3xl mb-4">🎨</div>
+          <h3 class="font-display text-2xl tracking-wider text-[#c8a44e] mb-2">PIGMENTAÇÃO</h3>
+          <p class="text-[#e8e0d0] opacity-60 text-sm leading-relaxed">Pigmentação para barba e cabelo, visual renovado.</p>
+          <p class="font-display text-xl text-[#c8a44e] mt-4">R$ 40</p>
+        </div>
+        <div class="service-card bg-[#111108] rounded-sm p-8 text-center">
+          <div class="text-3xl mb-4">👑</div>
+          <h3 class="font-display text-2xl tracking-wider text-[#c8a44e] mb-2">VIP</h3>
+          <p class="text-[#e8e0d0] opacity-60 text-sm leading-relaxed">Corte + barba + hidratação + sobrancelha. Experiência completa.</p>
+          <p class="font-display text-xl text-[#c8a44e] mt-4">R$ 110</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="scroll-section relative z-10 py-20 px-6" style="background: linear-gradient(180deg, transparent, rgba(26,18,7,0.4), transparent);">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-10">
+        <p class="text-[#c8a44e] tracking-[0.3em] uppercase text-xs mb-2">Quem somos</p>
+        <h2 class="font-display text-4xl sm:text-5xl tracking-[0.1em] text-[#e8e0d0]">SOBRE NÓS</h2>
+        <div class="gold-line w-16 mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div class="gallery-item rounded-sm flex items-center justify-center text-6xl">💈</div>
+        <div>
+          <p id="el-about-text" class="text-[#e8e0d0] opacity-80 leading-relaxed text-base mb-6">
+            A BG Bagual Barbearia nasceu com a missão de resgatar a tradição do corte masculino com a identidade gaúcha. Aqui, cada cliente é tratado como um verdadeiro bagual, com respeito, estilo e dedicação. Nosso espaço foi pensado pra você relaxar enquanto cuida da aparência.
+          </p>
+          <div class="grid grid-cols-3 gap-4 text-center">
+            <div>
+              <p class="font-display text-3xl text-[#c8a44e]">500+</p>
+              <p class="text-xs tracking-wider uppercase text-[#e8e0d0] opacity-50">Clientes</p>
+            </div>
+            <div>
+              <p class="font-display text-3xl text-[#c8a44e]">5★</p>
+              <p class="text-xs tracking-wider uppercase text-[#e8e0d0] opacity-50">Avaliação</p>
+            </div>
+            <div>
+              <p class="font-display text-3xl text-[#c8a44e]">3+</p>
+              <p class="text-xs tracking-wider uppercase text-[#e8e0d0] opacity-50">Anos</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="scroll-section relative z-10 py-20 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <p class="text-[#c8a44e] tracking-[0.3em] uppercase text-xs mb-2">Depoimentos</p>
+      <h2 class="font-display text-4xl sm:text-5xl tracking-[0.1em] text-[#e8e0d0] mb-10">CLIENTES</h2>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-[#111108] border border-[rgba(200,164,78,0.1)] p-8 rounded-sm text-left">
+          <div class="flex gap-1 text-[#c8a44e] mb-3">★★★★★</div>
+          <p class="text-[#e8e0d0] opacity-70 text-sm leading-relaxed italic">"Melhor barbearia da região. Ambiente top, atendimento nota 10. Saio de lá me sentindo um novo homem!"</p>
+          <p class="font-display text-[#c8a44e] tracking-wider mt-4">- RAFAEL S.</p>
+        </div>
+        <div class="bg-[#111108] border border-[rgba(200,164,78,0.1)] p-8 rounded-sm text-left">
+          <div class="flex gap-1 text-[#c8a44e] mb-3">★★★★★</div>
+          <p class="text-[#e8e0d0] opacity-70 text-sm leading-relaxed italic">"Profissionalismo e qualidade. A barba fica perfeita, e o combo vale muito a pena. Recomendo demais!"</p>
+          <p class="font-display text-[#c8a44e] tracking-wider mt-4">- LUCAS M.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="scroll-section relative z-10 py-20 px-6" style="background: linear-gradient(180deg, transparent, rgba(26,18,7,0.4), transparent);">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-10">
+        <p class="text-[#c8a44e] tracking-[0.3em] uppercase text-xs mb-2">Fale conosco</p>
+        <h2 class="font-display text-4xl sm:text-5xl tracking-[0.1em] text-[#e8e0d0]">CONTATO</h2>
+        <div class="gold-line w-16 mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 text-center">
+        <div class="flex flex-col items-center gap-3">
+          <div class="w-14 h-14 rounded-full border border-[#c8a44e] flex items-center justify-center">
+            <i data-lucide="map-pin" style="width:22px;height:22px;color:#c8a44e;"></i>
+          </div>
+          <h3 class="font-display text-lg tracking-wider text-[#c8a44e]">ENDEREÇO</h3>
+          <p id="el-address" class="text-[#e8e0d0] opacity-60 text-sm">Atendimento com hora marcada<br />Consulte o local no Instagram</p>
+        </div>
+
+        <div class="flex flex-col items-center gap-3">
+          <div class="w-14 h-14 rounded-full border border-[#c8a44e] flex items-center justify-center">
+            <i data-lucide="phone" style="width:22px;height:22px;color:#c8a44e;"></i>
+          </div>
+          <h3 class="font-display text-lg tracking-wider text-[#c8a44e]">WHATSAPP</h3>
+          <p id="el-phone" class="text-[#e8e0d0] opacity-60 text-sm">Clique no botão verde para chamar</p>
+        </div>
+
+        <div class="flex flex-col items-center gap-3">
+          <div class="w-14 h-14 rounded-full border border-[#c8a44e] flex items-center justify-center">
+            <i data-lucide="clock" style="width:22px;height:22px;color:#c8a44e;"></i>
+          </div>
+          <h3 class="font-display text-lg tracking-wider text-[#c8a44e]">HORÁRIO</h3>
+          <p class="text-[#e8e0d0] opacity-60 text-sm">Seg - Sáb<br />09:00 - 20:00</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-12">
+        <a href="https://www.instagram.com/bgbagual.barbearia/" target="_blank" rel="noopener noreferrer" class="cta-btn inline-flex items-center gap-3 bg-[#c8a44e] text-[#0a0a0a] font-display text-lg tracking-[0.1em] px-8 py-3">
+          <i data-lucide="instagram" style="width:20px;height:20px;"></i>
+          SIGA NO INSTAGRAM
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <a
+    href="https://api.whatsapp.com/send?text=Ola%2C%20quero%20agendar%20na%20BG%20Bagual%20Barbearia"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Chamar no WhatsApp"
+    data-whatsapp-link
+  >
+    <i data-lucide="message-circle" style="width:24px;height:24px;"></i>
+    <span>WhatsApp</span>
+  </a>
+
+  <footer class="relative z-10 border-t border-[rgba(200,164,78,0.15)] py-8 px-6 text-center">
+    <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-full border border-[#c8a44e] flex items-center justify-center">
+          <span class="font-display text-[#c8a44e] text-xs">BG</span>
+        </div>
+        <span class="font-display tracking-[0.15em] text-sm text-[#e8e0d0]">BAGUAL BARBEARIA</span>
+      </div>
+      <p class="text-[#e8e0d0] opacity-40 text-xs">© 2026 BG Bagual Barbearia. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
